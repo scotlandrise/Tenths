@@ -1,0 +1,15 @@
+baseURL = "https://scotlandrise.github.io/Tenths/"
+languageCode = "en-us"
+title = "Tenths"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "section"]
+
+[params]
+  tagline = "Find the tenths. Lap telemetry and comparison for sim racing."
+  description = "Record your laps in Assetto Corsa EVO and Project Motor Racing, compare them with a reference and see exactly where you lose time."
+  repo = "https://github.com/scotlandrise/Tenths"
+  download = "https://github.com/scotlandrise/Tenths/releases/latest"
+  wiki = "https://github.com/scotlandrise/Tenths/wiki"
+  version = "0.4"
+
+[markup.goldmark.renderer]
+  unsafe = true
