@@ -63,6 +63,10 @@ Everything else is in the [**Wiki**](../../wiki):
 | [Settings Files](../../wiki/Settings-Files) | `graphs.json`, `grab.json`, `backgrounds.json` |
 | [FAQ](../../wiki/FAQ) | Common questions and problems |
 
+## Support
+
+Tenths is free. If it helps you find time on track, you can [**support its development**](https://buy.stripe.com/bJeeVd3D2fqH34gf9o2sM00) (any amount, by card, Apple Pay or Google Pay).
+
 ## Feedback
 
 Found a bug or have an idea? Open an [**issue**](../../issues). For bugs, attaching the `.json.gz` file of the laps helps a lot.

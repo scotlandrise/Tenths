@@ -9,6 +9,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "section"]
   repo = "https://github.com/scotlandrise/Tenths"
   download = "https://github.com/scotlandrise/Tenths/releases/latest"
   wiki = "https://github.com/scotlandrise/Tenths/wiki"
+  donate = "https://buy.stripe.com/bJeeVd3D2fqH34gf9o2sM00"
   version = "0.4"
 
 [markup.goldmark.renderer]
