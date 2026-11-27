@@ -1,0 +1,85 @@
+name: Bug report
+description: Something does not work as it should.
+title: "[Bug] "
+labels: ["Bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The more precise the report, the faster the fix.
+        Search the [existing issues](https://github.com/scotlandrise/Tenths/issues) first: the problem may already be known.
+
+  - type: input
+    id: version
+    attributes:
+      label: Tenths version
+      description: In the title bar or in **Help** (e.g. 0.4.9827.31074).
+      placeholder: 0.4.9827.31074
+    validations:
+      required: true
+
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Assetto Corsa EVO
+        - Project Motor Racing
+        - Both
+        - Not related to a game
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - Grab (recording laps)
+        - Analyze (graphs, comparison, zones)
+        - Track map, image or turn labels
+        - Reference laps database
+        - Updates
+        - Installation / start
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: track
+    attributes:
+      label: Car and track
+      description: If the problem happens with a specific car or track.
+      placeholder: Mustang GT3 @ Derby National
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got instead. Error messages word for word.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Grab window, game Project Motor Racing, automatic
+        2. Drive 3 laps at Derby
+        3. Open the saved file in Analyze
+        4. ...
+
+  - type: textarea
+    id: files
+    attributes:
+      label: Laps file and screenshots
+      description: |
+        The `.json.gz` file of the laps helps a lot (zip it if GitHub refuses it). Drag files and screenshots here.
+        Settings are in `%LOCALAPPDATA%\Tenths` (`grab.json`, `graphs.json`) if they matter.
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+      placeholder: Windows 11 24H2

@@ -1,0 +1,55 @@
+name: Track image or data
+description: A track without image, an image not aligned with the laps, missing or wrong turns and splits.
+title: "[Track] "
+labels: ["Track"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Track images, turns and splits are separate for each game: the same circuit has different
+        coordinates in Assetto Corsa EVO and in Project Motor Racing.
+
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Assetto Corsa EVO
+        - Project Motor Racing
+    validations:
+      required: true
+
+  - type: input
+    id: track
+    attributes:
+      label: Track and layout
+      description: As shown in Tenths (or the file name of the laps).
+      placeholder: Derby National
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Problem
+      multiple: true
+      options:
+        - No track image
+        - Image not aligned with the laps (shifted, scaled or rotated)
+        - Turn names missing or wrong
+        - Splits missing or wrong
+        - Satellite background missing or wrong
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Which turns, where the image is off, the right names or positions if you know them.
+
+  - type: textarea
+    id: files
+    attributes:
+      label: Laps file and screenshots
+      description: A `.json.gz` file with a few clean laps on that track lets us align the image. Zip it if GitHub refuses it.

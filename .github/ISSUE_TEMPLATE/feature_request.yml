@@ -1,0 +1,40 @@
+name: Idea or request
+description: Something new, or something that could work better.
+title: "[Idea] "
+labels: ["Enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. Search the [existing issues](https://github.com/scotlandrise/Tenths/issues) first: someone may have asked already.
+
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Assetto Corsa EVO
+        - Project Motor Racing
+        - Both / any game
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you would like Tenths to do.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What you are trying to find out or to do on track, and how you do it today.
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Examples, sketches, screenshots
+      description: From other tools too, if they do something similar.

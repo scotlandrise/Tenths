@@ -1,0 +1,16 @@
+name: Task
+description: Work to do on Tenths (for the maintainers).
+labels: ["Task"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How to know it is finished.
