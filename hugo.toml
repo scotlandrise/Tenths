@@ -5,7 +5,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "section"]
 
 [params]
   tagline = "Find the tenths. Lap telemetry and comparison for sim racing."
-  description = "Record your laps in Assetto Corsa EVO and Project Motor Racing, compare them with a reference and see exactly where you lose time."
+  description = "Record your laps and stages in Assetto Corsa EVO, Project Motor Racing and Assetto Corsa Rally, compare them with a reference and see exactly where you lose time."
   repo = "https://github.com/scotlandrise/Tenths"
   download = "https://github.com/scotlandrise/Tenths/releases/latest"
   wiki = "https://github.com/scotlandrise/Tenths/wiki"

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Record your laps in Assetto Corsa EVO and Project Motor Racing, compare them with a reference and see exactly where you lose time.</b>
+  <b>Record your laps and stages in Assetto Corsa EVO, Project Motor Racing and Assetto Corsa Rally, compare them with a reference and see exactly where you lose time.</b>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ## Features
 
-- **Live grab**: record laps straight from Assetto Corsa EVO or Project Motor Racing, saved by hand or automatically.
+- **Live grab**: record laps straight from Assetto Corsa EVO, Project Motor Racing or Assetto Corsa Rally (each stage run is a lap), saved by hand or automatically.
 - **Lap vs reference**: two laps aligned by track position, every channel side by side, with the time difference along the whole lap.
 - **Zones**: the parts of the track where you lose or gain the most time, found for you and sorted by impact.
 - **Reference laps**: a local database of laps to beat, ready to reuse.
@@ -34,7 +34,7 @@
 2. Put it in any folder (for example `C:\Tools\Tenths\`). Settings and reference laps are kept in `%LOCALAPPDATA%\Tenths`.
 3. Run it.
 
-**Requirements:** Windows 10 or 11, 64-bit. Assetto Corsa EVO or Project Motor Racing is needed only to record laps.
+**Requirements:** Windows 10 or 11, 64-bit. Assetto Corsa EVO, Project Motor Racing or Assetto Corsa Rally is needed only to record laps.
 
 > **Tenths was called EvoTelemetry** until version 0.2: same app, new name, your settings and reference laps carry over.
 
@@ -73,4 +73,4 @@ Found a bug or have an idea? Open an [**issue**](../../issues). For bugs, attach
 
 ---
 
-<sub>Tenths is an independent tool, not affiliated with or endorsed by the publishers of Assetto Corsa EVO or Project Motor Racing. Satellite imagery: USDA NAIP (public domain).</sub>
+<sub>Tenths is an independent tool, not affiliated with or endorsed by the publishers of Assetto Corsa EVO, Project Motor Racing or Assetto Corsa Rally. Satellite imagery: USDA NAIP (public domain).</sub>
