@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.LanguageCode }}">
+<html lang="{{ site.Language.Locale }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -55,7 +55,7 @@
       <div class="wrap">
         <h2>Everything you need to find time</h2>
         <div class="grid">
-          {{ range site.Data.features }}
+          {{ range hugo.Data.features }}
           <article class="card">
             <div class="icon">{{ .icon }}</div>
             <h3>{{ .title }}</h3>
@@ -70,7 +70,7 @@
       <div class="wrap">
         <h2>How it works</h2>
         <ol class="steps">
-          {{ range $i, $s := site.Data.steps }}
+          {{ range $i, $s := hugo.Data.steps }}
           <li><span class="num">{{ add $i 1 }}</span><h3>{{ $s.title }}</h3><p>{{ $s.text }}</p></li>
           {{ end }}
         </ol>
